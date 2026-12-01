@@ -24,7 +24,7 @@ Known alliance regions are included from the supplied brief:
 
 The bundled records were read from the `State 4124 - Alliance Members` and `State 4191 Members` sheets. Subtotal rows such as “Total / الإجمالي” are retained as source rows and excluded from player counts. The alliance member totals and power sums come from those player records. Power values are displayed in millions. In FC comparisons, “above FC N” means strictly higher than the selected FC level; `Lv.` entries without an FC label are left out of that FC calculation.
 
-On **Players**, enter a minimum power (in millions) to filter the selected state and see how many players match. On **Compare states**, change the power cutoff to compare counts and average power across both states, choose one alliance from each state for a direct comparison, select an FC cutoff, and choose top 10, 20, 50, or 100 players by power.
+On **Players**, filter by minimum/maximum power, FC1–FC5, alliance, or player name. The result count updates as you change filters; sorting by power, name, alliance, or level works together with the filters. Use **Clear Filters** to reset the filters while keeping the selected sort order. Power sorts as a number and displays in millions (for example, 125.5M). On **Compare states**, change the power cutoff to compare counts and average power across both states, choose one alliance from each state for a direct comparison, select an FC cutoff, and choose top 10, 20, 50, or 100 players by power.
 
 ## Editing access
 
