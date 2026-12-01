@@ -26,16 +26,8 @@ The bundled records were read from the `State 4124 - Alliance Members` and `Stat
 
 On **Players**, enter a minimum power (in millions) to filter the selected state and see how many players match. On **Compare states**, change the power cutoff to compare counts and average power across both states, choose one alliance from each state for a direct comparison, select an FC cutoff, and choose top 10, 20, 50, or 100 players by power.
 
-## Roles, shared data, and authentication
+## Editing access
 
-The role menu is a **UI preview only**. It does not authenticate people, protect routes, or enforce permissions. The browser keeps imported workbooks in that browser's `localStorage`, so data does not sync to other people or devices, and there is no secure multi-user editing yet.
+On first use, set up the owner with game ID **720325835**, choose a numeric access code, and choose the maximum number of permitted IDs (the maximum includes the owner). After signing in, the owner can change the code and limit, add editor IDs, and remove them. Only signed-in, permitted IDs see the workbook import controls; everyone else can still view the dashboard. All editors use the owner-managed numeric code.
 
-For the requested production roles, connect a backend such as Supabase:
-
-1. Create the database tables for states, alliances, players, and workbook import metadata.
-2. Enable Supabase Auth and register the Owner and Editor accounts.
-3. Add a role/profile table and Row Level Security policies: public viewers may select data; editors may insert/update/delete records in all states; the owner can also manage users and roles.
-4. Replace browser `localStorage` reads/writes with authenticated database queries and enforce permissions on the server/database, not just in the UI.
-5. Add environment variables for the Supabase project URL and public anon key. Never put a service-role secret in the browser.
-
-Until those steps are configured, this is a source-editable prototype, not a deployed or access-controlled site. The importer and role menu do not enforce editing permissions.
+This is a browser-only prototype: the access list, code, and imported data are stored in that browser's `localStorage`, and the signed-in session is stored in `sessionStorage`. This is a basic local gate, not secure authentication; someone with access to the browser or site code can bypass it, and settings/data do not sync between devices. A deployed site that needs real protection must verify IDs and permissions on a server or database.

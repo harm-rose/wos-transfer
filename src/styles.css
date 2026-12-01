@@ -1691,6 +1691,7 @@ button {
 }
 
 .filter-strip input,
+.filter-strip select,
 .threshold-panel input,
 .alliance-compare-controls select,
 .fc-select select {
@@ -1711,6 +1712,10 @@ button {
     margin-left: auto;
 }
 
+.filter-strip select {
+    cursor: pointer;
+}
+
 .filter-count b {
     font-size: 16px;
     color: #f3eff2;
@@ -1719,6 +1724,198 @@ button {
 
 .filter-count small {
     color: #706c75;
+}
+
+.top-actions {
+    flex-wrap: wrap;
+}
+
+.access-user {
+    color: #aaa4ad;
+    font: 8px var(--mono);
+}
+
+.access-link {
+    border: 1px solid #38353d;
+    border-radius: 4px;
+    padding: 7px 9px;
+    background: #171619;
+    color: #ded9e0;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.access-link:hover,
+.editor-id-row button:hover {
+    border-color: #b64a52;
+    color: #fff;
+}
+
+.access-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: grid;
+    place-items: center;
+    padding: 18px;
+    background: rgba(7, 6, 8, .82);
+    backdrop-filter: blur(5px);
+}
+
+.access-dialog {
+    width: min(100%, 430px);
+    max-height: min(90vh, 720px);
+    overflow: auto;
+    position: relative;
+    border: 1px solid #383139;
+    border-radius: 7px;
+    padding: 25px;
+    background: #141215;
+    box-shadow: 0 20px 80px #000a;
+    color: #eee9ef;
+    direction: rtl;
+    text-align: right;
+}
+
+.access-dialog h2 {
+    margin: 7px 0 8px;
+    font-size: 20px;
+}
+
+.access-dialog > p {
+    color: #aaa4ad;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0 0 17px;
+}
+
+.access-dialog form,
+.access-dialog form label,
+.add-editor label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.access-dialog form,
+.editor-list,
+.add-editor {
+    gap: 12px;
+}
+
+.access-dialog form label,
+.add-editor label {
+    color: #b4aeb7;
+    font-size: 11px;
+}
+
+.access-dialog input,
+.add-editor input {
+    width: 100%;
+    border: 1px solid #3a353d;
+    border-radius: 4px;
+    padding: 10px 11px;
+    background: #0e0d0f;
+    color: #f4f0f5;
+    outline: none;
+    font: 12px var(--mono);
+    direction: ltr;
+    text-align: left;
+}
+
+.access-dialog input:focus,
+.add-editor input:focus {
+    border-color: #bd4f57;
+}
+
+.access-dialog input[readonly] {
+    color: #c18b8f;
+}
+
+.access-dialog form .primary,
+.access-dialog form .outline {
+    margin-top: 3px;
+    padding: 10px 13px;
+    cursor: pointer;
+}
+
+.access-dialog small {
+    color: #79747e;
+    font-size: 9px;
+}
+
+.access-close {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    border: 0;
+    background: transparent;
+    color: #aaa4ad;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.editor-list {
+    display: flex;
+    flex-direction: column;
+    margin-top: 17px;
+    color: #bcb6c0;
+    font-size: 11px;
+}
+
+.editor-id-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 10px;
+    border: 1px solid #302c33;
+    border-radius: 4px;
+    background: #100f11;
+    direction: ltr;
+    font: 10px var(--mono);
+}
+
+.editor-id-row button {
+    border: 1px solid #42373b;
+    border-radius: 3px;
+    padding: 5px 8px;
+    background: #1a1619;
+    color: #c99da0;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.add-editor {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    margin-top: 12px;
+}
+
+.add-editor .outline {
+    padding: 9px 12px;
+    cursor: pointer;
+}
+
+.access-error,
+.access-success {
+    border-radius: 4px;
+    margin-top: 12px;
+    padding: 9px 11px;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.access-error {
+    border: 1px solid #6c343a;
+    background: #2a1518;
+    color: #f0a6ab;
+}
+
+.access-success {
+    border: 1px solid #315a44;
+    background: #132319;
+    color: #a5d5b5;
 }
 
 /* THRESHOLD PANEL */
